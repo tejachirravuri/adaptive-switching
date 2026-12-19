@@ -144,14 +144,20 @@ def plot_coverage(summary: pd.DataFrame, title: str, path, delta: float = 0.05):
 
     fig, ax = plt.subplots(figsize=(6.5, 4))
     eps_labels = [f"{e:g}" for e in EPS_GRID]
-    for (m, s), c in [(("ltt", "lr_conf"), "#d62728"), (("crc", "lr_conf"), "#1f77b4"),
-                      (("plugin", "lr_conf"), "#2ca02c"), (("ltt_frame_units", "lr_conf"), "#ff7f0e")]:
+    spec = [(("ltt", "lr_conf"), "#d62728", "o", "-", 9, "LTT (guarantee)"),
+            (("crc", "lr_conf"), "#1f77b4", "s", "--", 6, "CRC (expectation guarantee)"),
+            (("plugin", "lr_conf"), "#2ca02c", "^", "-", 6, "plug-in (no guarantee)"),
+            (("ltt_frame_units", "lr_conf"), "#ff7f0e", "v", "-", 6, "LTT, frames as units (wrong)")]
+    for (m, s), c, mk, ls, ms, lab in spec:
         g = summary[(summary.method == m) & (summary.scorer == s)].set_index("eps_label").reindex(eps_labels)
-        ax.plot(EPS_GRID, g.covered, marker="o", color=c, label=f"{m}")
+        ax.plot(EPS_GRID, g.covered, marker=mk, ls=ls, ms=ms, color=c, label=lab, mfc="none" if mk == "o" else c)
     ax.axhline(1 - delta, color="k", ls="--", lw=1, label=f"1 - delta = {1 - delta:.2f}")
     ax.set_xscale("log")
     ax.set_xlabel("target risk epsilon (mean quality loss per video)")
     ax.set_ylabel("share of splits with test risk <= epsilon")
+    ax.text(0.02, 0.03, "score: lr_conf. LTT certifies no threshold and escalates every frame; CRC does the same whenever\n"
+            "epsilon < 1/(n_cal + 1). Their coverage of 1.0 is therefore trivial.",
+            transform=ax.transAxes, fontsize=7)
     ax.set_ylim(-0.02, 1.02)
     ax.set_title(title, fontsize=10)
     ax.grid(alpha=0.3)
@@ -184,8 +190,11 @@ def plot_paired(deltas: pd.DataFrame, title: str, path):
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    show = deltas[deltas.method.isin(["plugin", "crc", "ltt", "rank@conf_ema_usage", "oracle@conf_ema_usage",
-                                      "random@conf_ema_usage", "fast_only", "accurate_only", "conf_ema_reset"])]
+    keep_scorers = {"-", "low_conf", "lr_conf"}
+    show = deltas[deltas.method.isin(["plugin", "ltt", "rank@conf_ema_usage", "oracle@conf_ema_usage",
+                                      "random@conf_ema_usage", "fast_only", "accurate_only", "conf_ema_reset"])
+                  & deltas.scorer.isin(keep_scorers)]
+    show = show[~((show.method == "ltt") & (show.scorer == "low_conf"))]  # identical to ltt:lr_conf
     fig, ax = plt.subplots(figsize=(7.5, 5))
     cmap = {"plugin": "#2ca02c", "crc": "#1f77b4", "ltt": "#d62728", "rank@conf_ema_usage": "#9467bd",
             "oracle@conf_ema_usage": "#7f7f7f", "random@conf_ema_usage": "k", "fast_only": "k", "conf_ema_reset": "#ff7f0e",
@@ -197,8 +206,10 @@ def plot_paired(deltas: pd.DataFrame, title: str, path):
                     yerr=[[r.d_quality_mean - r.d_quality_lo], [r.d_quality_hi - r.d_quality_mean]],
                     fmt=marks.get(r.scorer, "o"), color=cmap.get(r.method, "k"), alpha=0.8, ms=6, lw=0.8,
                     capsize=2)
-        ax.annotate(f"{r.method}:{r.scorer}" if r.scorer != "-" else r.method, (r.d_cost_mean, r.d_quality_mean),
-                    fontsize=6, xytext=(4, 3), textcoords="offset points")
+        lab = f"{r.method}:{r.scorer}" if r.scorer != "-" else r.method
+        lab = lab.replace("@conf_ema_usage", "@same usage")
+        off = {"ltt": (5, -12), "plugin": (5, 4 if r.scorer == "lr_conf" else -12)}.get(r.method, (5, 4))
+        ax.annotate(lab, (r.d_cost_mean, r.d_quality_mean), fontsize=7, xytext=off, textcoords="offset points")
     ax.axhline(0, color="k", lw=0.8)
     ax.axvline(0, color="k", lw=0.8)
     unit = "J/frame" if deltas.cost.iloc[0] == "energy_j" else "accurate usage"

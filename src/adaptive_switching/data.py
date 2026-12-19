@@ -73,7 +73,9 @@ def load_anti_uav(pair: str = "yolov8", root: Path = DEFAULT_ROOT) -> pd.DataFra
     ids = ce.image_file.map(sequence_id)
     df = pd.DataFrame({
         "dataset": f"anti_uav_{pair}",
-        "domain": "anti_uav",
+        # Jetson energy was measured for the YOLOv8 pair only; another domain label keeps
+        # the YOLO26 run on accurate-usage cost instead of borrowing YOLOv8 energies.
+        "domain": "anti_uav" if pair == "yolov8" else f"anti_uav_{pair}",
         "video": [s for s, _ in ids],
         "raw_frame": [f for _, f in ids],
         "image_idx": ce.image_idx.values,

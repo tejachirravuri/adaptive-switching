@@ -1,0 +1,61 @@
+{
+  "meta": {
+    "dataset": "insulators",
+    "splits": 300,
+    "seed": 2026,
+    "delta": 0.05,
+    "split_sizes_train_cal_test": [
+      4,
+      5,
+      5
+    ],
+    "runtime_s": 489.2
+  },
+  "full_data": {
+    "n_frames": 79429,
+    "n_videos": 14,
+    "frames_where_accurate_helps": 10727,
+    "videos_where_accurate_helps": 14,
+    "fast_only": {
+      "risk_video": 0.18039716260069288,
+      "risk_frame": 0.13505142957861738,
+      "usage": 0.0,
+      "quality": 0.8649485704213826,
+      "agreement": 0.7876342393836004,
+      "energy_j": 0.32931122134233093
+    },
+    "accurate_only": {
+      "risk_video": 0.0,
+      "risk_frame": 0.0,
+      "usage": 1.0,
+      "quality": 1.0,
+      "agreement": 1.0,
+      "energy_j": 3.314887786576692
+    },
+    "escalate_all_cascade": {
+      "risk_video": 0.0,
+      "risk_frame": 0.0,
+      "usage": 1.0,
+      "quality": 1.0,
+      "agreement": 1.0,
+      "energy_j": 3.644199007919022
+    },
+    "conf_ema_recorded_thesis_stream": {
+      "risk_video": 0.1060348179368971,
+      "risk_frame": 0.08097798033463849,
+      "usage": 0.2968059524858679,
+      "quality": 0.9190220196653616,
+      "agreement": 0.8816553148094525,
+      "energy_j": 1.3126871923352932
+    },
+    "conf_ema_per_video_reset": {
+      "risk_video": 0.1060348179368971,
+      "risk_frame": 0.08097798033463849,
+      "usage": 0.2968059524858679,
+      "quality": 0.9190220196653616,
+      "agreement": 0.8816553148094525,
+      "energy_j": 1.3126871923352932
+    },
+    "oracle_min_usage_zero_loss": 0.13505142957861738
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "dataset": "anti_uav_yolo26",
+    "splits": 500,
+    "seed": 2026,
+    "delta": 0.05,
+    "split_sizes_train_cal_test": [
+      22,
+      22,
+      23
+    ],
+    "runtime_s": 670.5
+  },
+  "full_data": {
+    "n_frames": 6208,
+    "n_videos": 67,
+    "frames_where_accurate_helps": 92,
+    "videos_where_accurate_helps": 37,
+    "fast_only": {
+      "risk_video": 0.008138375651333992,
+      "risk_frame": 0.00853737113402062,
+      "usage": 0.0,
+      "quality": 0.9776632302405498
+    },
+    "accurate_only": {
+      "risk_video": 0.0,
+      "risk_frame": 0.0,
+      "usage": 1.0,
+      "quality": 0.9745758161512027
+    },
+    "escalate_all_cascade": {
+      "risk_video": 0.0,
+      "risk_frame": 0.0,
+      "usage": 1.0,
+      "quality": 0.9745758161512027
+    },
+    "conf_ema_recorded_thesis_stream": {
+      "risk_video": 0.004495167366565113,
+      "risk_frame": 0.00469823883161512,
+      "usage": 0.23679123711340205,
+      "quality": 0.9775558419243987
+    },
+    "conf_ema_per_video_reset": {
+      "risk_video": 0.0065882316345756775,
+      "risk_frame": 0.006872852233676977,
+      "usage": 0.05653994845360825,
+      "quality": 0.9784686426116838
+    },
+    "oracle_min_usage_zero_loss": 0.014819587628865979
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "primary_method": "ltt on lr_conf (delta=0.05)",
+  "cost_metric": "energy_j",
+  "C1_guarantee": {
+    "pass": true,
+    "coverage_by_eps": {
+      "conf_ema_cal": 1.0,
+      "0.002": 1.0,
+      "0.005": 1.0,
+      "0.01": 1.0,
+      "0.02": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0
+    },
+    "required": 0.95
+  },
+  "C2_efficiency": {
+    "pass": false,
+    "primary_mean_energy_j": 3.64370658180369,
+    "conf_ema_mean_energy_j": 1.3334475949668028,
+    "primary_mean_quality": 1.0,
+    "conf_ema_mean_quality": 0.916455873186394,
+    "primary_fallback_to_escalate_all_rate": 1.0
+  },
+  "secondary_at_conf_ema_target": [
+    {
+      "method": "crc",
+      "scorer": "conf_drop",
+      "mean_energy_j": 3.64370658180369,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 1.0,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 0.9133333333333333
+    },
+    {
+      "method": "crc",
+      "scorer": "low_conf",
+      "mean_energy_j": 3.506905782356192,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9977758453903601,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.001588680320153466,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 0.9133333333333333
+    },
+    {
+      "method": "crc",
+      "scorer": "lr_conf",
+      "mean_energy_j": 3.5583168870688207,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9986812096070511,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.001110156859517506,
+      "share_splits_cheaper_and_not_worse": 0.0033333333333333335,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 0.9133333333333333
+    },
+    {
+      "method": "crc",
+      "scorer": "lr_conf_texture",
+      "mean_energy_j": 3.5964423116667223,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9984781871285752,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0015990164393280938,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 0.9133333333333333
+    },
+    {
+      "method": "ltt",
+      "scorer": "conf_drop",
+      "mean_energy_j": 3.64370658180369,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 1.0,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 1.0
+    },
+    {
+      "method": "ltt",
+      "scorer": "low_conf",
+      "mean_energy_j": 3.64370658180369,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 1.0,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 1.0
+    },
+    {
+      "method": "ltt",
+      "scorer": "lr_conf",
+      "mean_energy_j": 3.64370658180369,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 1.0,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 1.0
+    },
+    {
+      "method": "ltt",
+      "scorer": "lr_conf_texture",
+      "mean_energy_j": 3.683985855703692,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 1.0,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0,
+      "share_splits_cheaper_and_not_worse": 0.0,
+      "coverage_vs_conf_ema_cal_risk": 1.0,
+      "fallback_all_rate": 1.0
+    },
+    {
+      "method": "ltt_frame_units",
+      "scorer": "lr_conf",
+      "mean_energy_j": 0.8713505788622933,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9021299083229496,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.11296345467720173,
+      "share_splits_cheaper_and_not_worse": 0.13,
+      "coverage_vs_conf_ema_cal_risk": 0.4766666666666667,
+      "fallback_all_rate": 0.0
+    },
+    {
+      "method": "plugin",
+      "scorer": "conf_drop",
+      "mean_energy_j": 1.3490450763627688,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9163801895737625,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.10886426280247084,
+      "share_splits_cheaper_and_not_worse": 0.0033333333333333335,
+      "coverage_vs_conf_ema_cal_risk": 0.4633333333333333,
+      "fallback_all_rate": 0.0
+    },
+    {
+      "method": "plugin",
+      "scorer": "low_conf",
+      "mean_energy_j": 1.236142791331865,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9124394514189242,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.0967728594487776,
+      "share_splits_cheaper_and_not_worse": 0.1,
+      "coverage_vs_conf_ema_cal_risk": 0.5733333333333334,
+      "fallback_all_rate": 0.0
+    },
+    {
+      "method": "plugin",
+      "scorer": "lr_conf",
+      "mean_energy_j": 0.9804259992040963,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9109043447860732,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.09993725245089599,
+      "share_splits_cheaper_and_not_worse": 0.21333333333333335,
+      "coverage_vs_conf_ema_cal_risk": 0.5366666666666666,
+      "fallback_all_rate": 0.0
+    },
+    {
+      "method": "plugin",
+      "scorer": "lr_conf_texture",
+      "mean_energy_j": 1.2442893957607912,
+      "conf_ema_mean_energy_j": 1.3334475949668028,
+      "mean_quality": 0.9125462310005821,
+      "conf_ema_mean_quality": 0.916455873186394,
+      "mean_risk_video": 0.10544089606408252,
+      "share_splits_cheaper_and_not_worse": 0.10333333333333333,
+      "coverage_vs_conf_ema_cal_risk": 0.5166666666666667,
+      "fallback_all_rate": 0.0
+    }
+  ]
+}

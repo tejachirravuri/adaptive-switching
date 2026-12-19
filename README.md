@@ -92,5 +92,5 @@ $env:DMS_THESIS_ROOT = "G:\Teja_Master_Thesis\dms_thesis"   # folder with the th
 .venv\Scripts\python scripts\run_study.py --dataset insulators --splits 300
 ```
 
-CPU only. Measured: 8-12 minutes per dataset on a 4-core laptop (the three ran in parallel).
-`scripts\\make_figures.py` redraws all figures from the saved result files.
+CPU only. Measured: 8-12 minutes per dataset on a laptop CPU (the three ran in parallel).
+`scripts\make_figures.py` redraws all figures from the saved result files.

@@ -84,7 +84,7 @@ src/adaptive_switching/
   online_study.py  Stage B2 streams of unseen videos, criteria check
 scripts/run_study.py, make_figures.py         Stage B
 scripts/run_online.py, make_b2_figures.py     Stage B2
-scripts/exploratory.py, exploratory_signed.py exploratory analyses (not pre-registered)
+scripts/exploratory*.py                       exploratory analyses (not pre-registered)
 tests/          pytest (synthetic + an integration test against the thesis data if present)
 results/<dataset>/  Stage B: summary.csv, splits.csv.gz, criteria.json, reference.json, figures
 results/b2/, results/exploratory/  Stage B2 and exploratory outputs

@@ -114,6 +114,23 @@ limit is hard (battery, thermal), not when average quality is the goal.
 Full tables, including quality at fixed usage levels and with a 10-frame minimum dwell:
 `results/exploratory/<dataset>/e1_signal_ablation.csv`.
 
+## Risk controller under an energy cap (exploratory, `scripts/exploratory_combined.py`)
+
+Escalate only if both the risk threshold and a usage-cap threshold agree (the cap
+tracker is clipped to [0, 1]). Cap = k x `conf_ema`'s offline usage.
+
+| | Insulators: miss rate, target met, quality, J | Anti-UAV v8: loss, target met, F1, J |
+|---|---|---|
+| `conf_ema` | 0.106, 57%, 0.894, 1.43 | 0.0033, 48%, 0.9783, 0.854 |
+| risk under cap x1 | 0.120, 57%, 0.880, 1.25 | 0.0035, 49%, 0.9786, 0.711 |
+| risk under cap x1.5 | 0.098, 63%, **0.903, 1.46** | 0.0034, 53%, 0.9786, 0.715 |
+| risk under cap x2 | 0.078, 63%, 0.922, 1.63 | 0.0033, 55%, 0.9787, 0.718 |
+
+On the insulators, a 1.5x cap matches `conf_ema`'s energy with higher quality and more
+videos on target. On Anti-UAV the cap never binds (the risk side already escalates
+less than `conf_ema`). The cap is approximate: probes count as accurate runs, and on
+the shortest streams usage ended up to 96% above the cap.
+
 ## Limitations
 
 - The online guarantee concerns the *estimated* loss and holds for the time average over a
@@ -125,7 +142,7 @@ Full tables, including quality at fixed usage levels and with a 10-frame minimum
   would be one continuous video.
 - Insulator ground truth is the accurate model itself, so "loss" there is disagreement,
   not error against labels.
-- The exploratory results (E1-E4) were not pre-registered and come from single analyses;
+- The exploratory results (E1-E5) were not pre-registered and come from single analyses;
   treat them as hypotheses for Stage C.
 
 ## What this means for Stage C

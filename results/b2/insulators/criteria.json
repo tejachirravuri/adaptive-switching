@@ -1,0 +1,36 @@
+{
+  "cost_metric": "energy_j",
+  "B2_C0_bound_holds_all_runs": true,
+  "B2_C1_risk_tracking": {
+    "pass": true,
+    "mean_realised_loss": 0.046621834943537104,
+    "mean_epsilon": 0.08106024213241055,
+    "share_runs_loss_le_eps_online": 0.7964285714285714,
+    "share_streams_loss_le_eps_fixed_plugin": 0.5714285714285714
+  },
+  "B2_C2_efficiency": {
+    "pass": false,
+    "online_mean_energy_j": 1.8522576888952167,
+    "conf_ema_mean_energy_j": 1.4302165632261763,
+    "online_mean_quality": 0.9533781650564629,
+    "conf_ema_mean_quality": 0.8939651820631029
+  },
+  "B2_C3_budget": {
+    "pass": false,
+    "share_streams_usage_within_10pct": 0.8571428571428571,
+    "mean_usage": 0.305501352886576,
+    "mean_u_star": 0.2969065006076597,
+    "budget_mean_energy_j": 1.3411739691346214,
+    "conf_ema_mean_energy_j": 1.4302165632261763,
+    "budget_mean_quality": 0.8725229388476429,
+    "conf_ema_mean_quality": 0.8939651820631029
+  },
+  "meta": {
+    "dataset": "insulators",
+    "stream_kind": "leave_one_out",
+    "reps": 14,
+    "probe_seeds": 20,
+    "seed": 2026,
+    "runtime_s": 30.4
+  }
+}

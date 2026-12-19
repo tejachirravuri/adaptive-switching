@@ -1,0 +1,36 @@
+{
+  "cost_metric": "usage",
+  "B2_C0_bound_holds_all_runs": true,
+  "B2_C1_risk_tracking": {
+    "pass": true,
+    "mean_realised_loss": 0.004384883855533104,
+    "mean_epsilon": 0.004745101445804963,
+    "share_runs_loss_le_eps_online": 0.615,
+    "share_streams_loss_le_eps_fixed_plugin": 0.46
+  },
+  "B2_C2_efficiency": {
+    "pass": true,
+    "online_mean_usage": 0.11824614918408911,
+    "conf_ema_mean_usage": 0.23857131507463109,
+    "online_mean_quality": 0.9789813699031135,
+    "conf_ema_mean_quality": 0.9771541882305357
+  },
+  "B2_C3_budget": {
+    "pass": true,
+    "share_streams_usage_within_10pct": 1.0,
+    "mean_usage": 0.23171827615966437,
+    "mean_u_star": 0.2348710105216422,
+    "budget_mean_usage": 0.23171827615966437,
+    "conf_ema_mean_usage": 0.23857131507463109,
+    "budget_mean_quality": 0.9784425329701623,
+    "conf_ema_mean_quality": 0.9771541882305357
+  },
+  "meta": {
+    "dataset": "anti_uav_yolo26",
+    "stream_kind": "half_concat",
+    "reps": 200,
+    "probe_seeds": 1,
+    "seed": 2026,
+    "runtime_s": 23.4
+  }
+}

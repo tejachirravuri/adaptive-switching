@@ -1,0 +1,22 @@
+{
+  "low_conf": {
+    "escalations": 1019,
+    "on_frames_where_accurate_is_worse": 18,
+    "on_frames_where_accurate_helps": 63
+  },
+  "conf_drop": {
+    "escalations": 1019,
+    "on_frames_where_accurate_is_worse": 5,
+    "on_frames_where_accurate_helps": 21
+  },
+  "conf_ema": {
+    "escalations": 1019,
+    "on_frames_where_accurate_is_worse": 15,
+    "on_frames_where_accurate_helps": 35
+  },
+  "totals": {
+    "frames": 6208,
+    "accurate_worse": 28,
+    "accurate_helps": 68
+  }
+}

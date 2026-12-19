@@ -6,7 +6,12 @@ with a statistical guarantee on quality loss**, and does that beat a hand-tuned
 switching policy on energy?
 
 Data: per-frame logs from my master's thesis on dynamic model switching (YOLOv8n vs
-YOLOv8l). The thesis data itself is not in this repo. Results: [RESULTS.md](RESULTS.md).
+YOLOv8l). The thesis data itself is not in this repo.
+
+- **Stage B** (offline calibration with guarantees): [RESULTS.md](RESULTS.md).
+  The guarantee holds but is vacuous at this data size; why, and what it would take.
+- **Stage B2** (online adaptive thresholds and an energy-budget controller):
+  [RESULTS_B2.md](RESULTS_B2.md). Pre-registered separately: [PREREGISTRATION_B2.md](PREREGISTRATION_B2.md).
 The study was pre-registered before any experiment ran: [PREREGISTRATION.md](PREREGISTRATION.md)
 (first commit).
 
@@ -75,9 +80,14 @@ src/adaptive_switching/
   study.py      repeated video-level splits and metrics
   report.py     curves, figures, pre-declared criteria check, sample-size table
   energy.py     Jetson energy model
-scripts/run_study.py
+  online.py     online risk controller (with probing) and energy-budget controller
+  online_study.py  Stage B2 streams of unseen videos, criteria check
+scripts/run_study.py, make_figures.py         Stage B
+scripts/run_online.py, make_b2_figures.py     Stage B2
+scripts/exploratory.py, exploratory_signed.py exploratory analyses (not pre-registered)
 tests/          pytest (synthetic + an integration test against the thesis data if present)
-results/<dataset>/  summary.csv, splits.csv.gz, criteria.json, reference.json, figures
+results/<dataset>/  Stage B: summary.csv, splits.csv.gz, criteria.json, reference.json, figures
+results/b2/, results/exploratory/  Stage B2 and exploratory outputs
 ```
 
 ## Reproduce
@@ -90,6 +100,9 @@ $env:DMS_THESIS_ROOT = "G:\Teja_Master_Thesis\dms_thesis"   # folder with the th
 .venv\Scripts\python scripts\run_study.py --dataset anti_uav_yolov8 --splits 500
 .venv\Scripts\python scripts\run_study.py --dataset anti_uav_yolo26 --splits 500
 .venv\Scripts\python scripts\run_study.py --dataset insulators --splits 300
+.venv\Scripts\python scripts\run_online.py --dataset insulators            # B2, ~30 s each
+.venv\Scripts\python scripts\run_online.py --dataset anti_uav_yolov8
+.venv\Scripts\python scripts\exploratory.py --dataset anti_uav_yolov8
 ```
 
 CPU only. Measured: 8-12 minutes per dataset on a laptop CPU (the three ran in parallel).

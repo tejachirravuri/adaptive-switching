@@ -1,0 +1,575 @@
+usage,quality,harm_share,help_caught,variant
+0.00016108,0.97719,0,0,"conf_drop (previous frame, thesis stream EMA)"
+0.0085374,0.97719,0,0,"conf_drop (previous frame, thesis stream EMA)"
+0.016914,0.97719,0,0,"conf_drop (previous frame, thesis stream EMA)"
+0.02529,0.97719,0.0063694,0.014706,"conf_drop (previous frame, thesis stream EMA)"
+0.033666,0.97719,0.0047847,0.014706,"conf_drop (previous frame, thesis stream EMA)"
+0.042043,0.97751,0.0076628,0.058824,"conf_drop (previous frame, thesis stream EMA)"
+0.050419,0.97773,0.01278,0.11765,"conf_drop (previous frame, thesis stream EMA)"
+0.058956,0.97762,0.016393,0.13235,"conf_drop (previous frame, thesis stream EMA)"
+0.067332,0.97735,0.021531,0.14706,"conf_drop (previous frame, thesis stream EMA)"
+0.075709,0.97773,0.021277,0.22059,"conf_drop (previous frame, thesis stream EMA)"
+0.084085,0.9784,0.019157,0.32353,"conf_drop (previous frame, thesis stream EMA)"
+0.092461,0.97907,0.019164,0.41176,"conf_drop (previous frame, thesis stream EMA)"
+0.10084,0.97922,0.017572,0.44118,"conf_drop (previous frame, thesis stream EMA)"
+0.10938,0.97941,0.0162,0.48529,"conf_drop (previous frame, thesis stream EMA)"
+0.11775,0.97946,0.015048,0.5,"conf_drop (previous frame, thesis stream EMA)"
+0.12613,0.97946,0.014049,0.5,"conf_drop (previous frame, thesis stream EMA)"
+0.1345,0.97941,0.014371,0.5,"conf_drop (previous frame, thesis stream EMA)"
+0.14288,0.97925,0.014656,0.5,"conf_drop (previous frame, thesis stream EMA)"
+0.15126,0.97909,0.014909,0.5,"conf_drop (previous frame, thesis stream EMA)"
+0.15979,0.97925,0.014113,0.51471,"conf_drop (previous frame, thesis stream EMA)"
+0.16817,0.97925,0.01341,0.51471,"conf_drop (previous frame, thesis stream EMA)"
+0.17655,0.97925,0.012774,0.51471,"conf_drop (previous frame, thesis stream EMA)"
+0.18492,0.97925,0.012195,0.51471,"conf_drop (previous frame, thesis stream EMA)"
+0.1933,0.97925,0.011667,0.51471,"conf_drop (previous frame, thesis stream EMA)"
+0.20168,0.97909,0.011981,0.51471,"conf_drop (previous frame, thesis stream EMA)"
+0.21005,0.97914,0.011503,0.52941,"conf_drop (previous frame, thesis stream EMA)"
+0.21859,0.97925,0.011791,0.54412,"conf_drop (previous frame, thesis stream EMA)"
+0.22697,0.97898,0.012775,0.55882,"conf_drop (previous frame, thesis stream EMA)"
+0.23534,0.97898,0.01232,0.55882,"conf_drop (previous frame, thesis stream EMA)"
+0.24372,0.97882,0.012558,0.55882,"conf_drop (previous frame, thesis stream EMA)"
+0.25209,0.97866,0.01278,0.55882,"conf_drop (previous frame, thesis stream EMA)"
+0.26047,0.97866,0.012369,0.55882,"conf_drop (previous frame, thesis stream EMA)"
+0.26901,0.97866,0.011976,0.55882,"conf_drop (previous frame, thesis stream EMA)"
+0.27738,0.97871,0.011614,0.57353,"conf_drop (previous frame, thesis stream EMA)"
+0.28576,0.97871,0.011274,0.57353,"conf_drop (previous frame, thesis stream EMA)"
+0.29414,0.97855,0.011501,0.57353,"conf_drop (previous frame, thesis stream EMA)"
+0.30251,0.97855,0.011182,0.57353,"conf_drop (previous frame, thesis stream EMA)"
+0.31089,0.9786,0.010881,0.58824,"conf_drop (previous frame, thesis stream EMA)"
+0.31943,0.9786,0.01059,0.58824,"conf_drop (previous frame, thesis stream EMA)"
+0.3278,0.9786,0.010319,0.58824,"conf_drop (previous frame, thesis stream EMA)"
+1,0.98046,0.0045103,1,"conf_drop (previous frame, thesis stream EMA)"
+0.057345,0.97826,0.005618,0.13235,low_conf (current frame)
+0.058956,0.97859,0.0054645,0.16176,low_conf (current frame)
+0.067332,0.97894,0.028708,0.41176,low_conf (current frame)
+0.075709,0.97965,0.029787,0.55882,low_conf (current frame)
+0.084085,0.97984,0.028736,0.61765,low_conf (current frame)
+0.092461,0.98005,0.026132,0.67647,low_conf (current frame)
+0.10084,0.98051,0.025559,0.80882,low_conf (current frame)
+0.10938,0.98067,0.025037,0.86765,low_conf (current frame)
+0.11775,0.98088,0.024624,0.91176,low_conf (current frame)
+0.12613,0.98105,0.022989,0.92647,low_conf (current frame)
+0.1345,0.98105,0.021557,0.92647,low_conf (current frame)
+0.14288,0.98105,0.020293,0.92647,low_conf (current frame)
+0.15126,0.98105,0.019169,0.92647,low_conf (current frame)
+0.15979,0.98105,0.018145,0.92647,low_conf (current frame)
+0.16817,0.98105,0.017241,0.92647,low_conf (current frame)
+0.17655,0.98121,0.016423,0.94118,low_conf (current frame)
+0.18492,0.98121,0.015679,0.94118,low_conf (current frame)
+0.1933,0.98121,0.015,0.94118,low_conf (current frame)
+0.20168,0.98121,0.014377,0.94118,low_conf (current frame)
+0.21005,0.98121,0.013804,0.94118,low_conf (current frame)
+0.21859,0.98121,0.013265,0.94118,low_conf (current frame)
+0.22697,0.98121,0.012775,0.94118,low_conf (current frame)
+0.23534,0.98121,0.01232,0.94118,low_conf (current frame)
+0.24372,0.98121,0.011897,0.94118,low_conf (current frame)
+0.25209,0.98121,0.011502,0.94118,low_conf (current frame)
+0.26063,0.98121,0.011125,0.94118,low_conf (current frame)
+0.26901,0.98126,0.010778,0.95588,low_conf (current frame)
+0.27738,0.98126,0.010453,0.95588,low_conf (current frame)
+0.28576,0.98126,0.010147,0.95588,low_conf (current frame)
+0.29414,0.98126,0.0098576,0.95588,low_conf (current frame)
+0.30251,0.98126,0.0095847,0.95588,low_conf (current frame)
+0.31089,0.98126,0.0093264,0.95588,low_conf (current frame)
+0.31943,0.98142,0.0090772,0.97059,low_conf (current frame)
+0.3278,0.98142,0.0088452,0.97059,low_conf (current frame)
+0.33618,0.98142,0.0086248,0.97059,low_conf (current frame)
+0.34456,0.98142,0.0084151,0.97059,low_conf (current frame)
+0.35293,0.98142,0.0082154,0.97059,low_conf (current frame)
+0.36131,0.98142,0.008025,0.97059,low_conf (current frame)
+0.36985,0.98142,0.0078397,0.97059,low_conf (current frame)
+0.37822,0.98142,0.0076661,0.97059,low_conf (current frame)
+0.3866,0.98142,0.0075,0.97059,low_conf (current frame)
+0.39497,0.98126,0.0077488,0.97059,low_conf (current frame)
+0.40335,0.98126,0.0075879,0.97059,low_conf (current frame)
+0.41173,0.98126,0.0074335,0.97059,low_conf (current frame)
+0.4201,0.98121,0.0076687,0.97059,low_conf (current frame)
+0.42864,0.98121,0.007516,0.97059,low_conf (current frame)
+0.43702,0.98115,0.0077405,0.97059,low_conf (current frame)
+0.44539,0.98099,0.0079566,0.97059,low_conf (current frame)
+0.45377,0.98099,0.0078097,0.97059,low_conf (current frame)
+0.46215,0.98083,0.0080167,0.97059,low_conf (current frame)
+0.47052,0.98067,0.0082164,0.97059,low_conf (current frame)
+0.47906,0.98067,0.0080699,0.97059,low_conf (current frame)
+0.48744,0.98051,0.0082617,0.97059,low_conf (current frame)
+0.49597,0.98051,0.0081195,0.97059,low_conf (current frame)
+0.50419,0.98051,0.0079872,0.97059,low_conf (current frame)
+0.51256,0.98051,0.0078567,0.97059,low_conf (current frame)
+0.52094,0.98035,0.0080396,0.97059,low_conf (current frame)
+0.52948,0.98035,0.0079099,0.97059,low_conf (current frame)
+0.53785,0.98035,0.0077868,0.97059,low_conf (current frame)
+0.54623,0.98035,0.0076674,0.97059,low_conf (current frame)
+0.55461,0.98035,0.0075516,0.97059,low_conf (current frame)
+0.56298,0.98035,0.0074392,0.97059,low_conf (current frame)
+0.57136,0.98035,0.0073301,0.97059,low_conf (current frame)
+0.5799,0.98035,0.0072222,0.97059,low_conf (current frame)
+0.58827,0.98035,0.0071194,0.97059,low_conf (current frame)
+0.59665,0.98035,0.0070194,0.97059,low_conf (current frame)
+0.60503,0.98019,0.0071885,0.97059,low_conf (current frame)
+0.6134,0.98019,0.0070903,0.97059,low_conf (current frame)
+0.62178,0.98019,0.0069948,0.97059,low_conf (current frame)
+0.63015,0.98019,0.0069018,0.97059,low_conf (current frame)
+0.63869,0.98019,0.0068096,0.97059,low_conf (current frame)
+0.64707,0.98013,0.0069704,0.97059,low_conf (current frame)
+0.65544,0.98029,0.0068813,0.98529,low_conf (current frame)
+0.66382,0.98029,0.0067945,0.98529,low_conf (current frame)
+0.6722,0.98029,0.0067098,0.98529,low_conf (current frame)
+0.68057,0.98029,0.0066272,0.98529,low_conf (current frame)
+0.68911,0.98029,0.0065451,0.98529,low_conf (current frame)
+0.69749,0.98029,0.0064665,0.98529,low_conf (current frame)
+0.70586,0.98029,0.0063898,0.98529,low_conf (current frame)
+0.71424,0.98029,0.0063148,0.98529,low_conf (current frame)
+0.72262,0.98029,0.0062416,0.98529,low_conf (current frame)
+0.73099,0.98029,0.0061701,0.98529,low_conf (current frame)
+0.73953,0.98029,0.0060989,0.98529,low_conf (current frame)
+0.74791,0.98029,0.0060306,0.98529,low_conf (current frame)
+0.75628,0.98046,0.0059638,1,low_conf (current frame)
+0.76466,0.98046,0.0058985,1,low_conf (current frame)
+0.77303,0.98046,0.0058345,1,low_conf (current frame)
+0.78141,0.98046,0.005772,1,low_conf (current frame)
+0.78995,0.98046,0.0057096,1,low_conf (current frame)
+0.79832,0.98046,0.0056497,1,low_conf (current frame)
+0.8067,0.98046,0.0055911,1,low_conf (current frame)
+0.81508,0.98046,0.0055336,1,low_conf (current frame)
+0.82345,0.98046,0.0054773,1,low_conf (current frame)
+0.83183,0.98046,0.0054222,1,low_conf (current frame)
+0.84021,0.98046,0.0053681,1,low_conf (current frame)
+0.84874,0.98046,0.0053141,1,low_conf (current frame)
+0.85712,0.98046,0.0052622,1,low_conf (current frame)
+0.8655,0.98046,0.0052112,1,low_conf (current frame)
+0.87387,0.98046,0.0051613,1,low_conf (current frame)
+0.88225,0.98046,0.0051123,1,low_conf (current frame)
+0.89062,0.98046,0.0050642,1,low_conf (current frame)
+0.89916,0.98046,0.0050161,1,low_conf (current frame)
+0.90754,0.98046,0.0049698,1,low_conf (current frame)
+0.91591,0.98046,0.0049244,1,low_conf (current frame)
+0.92429,0.98046,0.0048797,1,low_conf (current frame)
+0.93267,0.98046,0.0048359,1,low_conf (current frame)
+0.94104,0.98046,0.0047929,1,low_conf (current frame)
+0.94958,0.98046,0.0047498,1,low_conf (current frame)
+0.95796,0.98046,0.0047083,1,low_conf (current frame)
+0.96633,0.98046,0.0046674,1,low_conf (current frame)
+0.97471,0.98046,0.0046273,1,low_conf (current frame)
+0.98309,0.98046,0.0045879,1,low_conf (current frame)
+0.99146,0.98046,0.0045491,1,low_conf (current frame)
+1,0.98046,0.0045103,1,low_conf (current frame)
+0.057668,0.97741,0.0083799,0.073529,low_conf (previous frame)
+0.058956,0.97746,0.010929,0.088235,low_conf (previous frame)
+0.067332,0.97767,0.023923,0.20588,low_conf (previous frame)
+0.075709,0.97899,0.023404,0.41176,low_conf (previous frame)
+0.084085,0.97918,0.024904,0.48529,low_conf (previous frame)
+0.092461,0.97934,0.026132,0.54412,low_conf (previous frame)
+0.10084,0.97969,0.025559,0.63235,low_conf (previous frame)
+0.10938,0.97998,0.023564,0.67647,low_conf (previous frame)
+0.11775,0.98047,0.021888,0.72059,low_conf (previous frame)
+0.12613,0.98063,0.020434,0.73529,low_conf (previous frame)
+0.1345,0.98068,0.019162,0.75,low_conf (previous frame)
+0.14288,0.98068,0.018038,0.75,low_conf (previous frame)
+0.15126,0.98068,0.017039,0.75,low_conf (previous frame)
+0.15979,0.98078,0.016129,0.76471,low_conf (previous frame)
+0.16817,0.98078,0.015326,0.76471,low_conf (previous frame)
+0.17655,0.98078,0.014599,0.76471,low_conf (previous frame)
+0.18492,0.98094,0.013937,0.77941,low_conf (previous frame)
+0.1933,0.98094,0.013333,0.77941,low_conf (previous frame)
+0.20184,0.98094,0.012769,0.77941,low_conf (previous frame)
+0.21005,0.98094,0.01227,0.77941,low_conf (previous frame)
+0.21859,0.98094,0.011791,0.77941,low_conf (previous frame)
+0.22697,0.98083,0.012065,0.79412,low_conf (previous frame)
+0.23534,0.98083,0.011636,0.79412,low_conf (previous frame)
+0.24372,0.98088,0.011236,0.80882,low_conf (previous frame)
+0.25209,0.98088,0.010863,0.80882,low_conf (previous frame)
+0.26047,0.98105,0.010513,0.82353,low_conf (previous frame)
+0.26901,0.98105,0.01018,0.82353,low_conf (previous frame)
+0.27738,0.98105,0.0098722,0.82353,low_conf (previous frame)
+0.28576,0.9811,0.0095829,0.83824,low_conf (previous frame)
+0.29414,0.9811,0.00931,0.83824,low_conf (previous frame)
+0.30267,0.9811,0.0090474,0.83824,low_conf (previous frame)
+0.31089,0.9811,0.0088083,0.83824,low_conf (previous frame)
+0.31943,0.98094,0.0090772,0.83824,low_conf (previous frame)
+0.3278,0.9811,0.0088452,0.85294,low_conf (previous frame)
+0.33618,0.9811,0.0086248,0.85294,low_conf (previous frame)
+0.34456,0.9811,0.0084151,0.85294,low_conf (previous frame)
+0.35293,0.9811,0.0082154,0.85294,low_conf (previous frame)
+0.36131,0.9811,0.008025,0.85294,low_conf (previous frame)
+0.36985,0.98094,0.0082753,0.85294,low_conf (previous frame)
+0.37822,0.98094,0.008092,0.85294,low_conf (previous frame)
+0.3866,0.98094,0.0079167,0.85294,low_conf (previous frame)
+0.39497,0.98094,0.0077488,0.85294,low_conf (previous frame)
+0.40335,0.98094,0.0075879,0.85294,low_conf (previous frame)
+0.41173,0.98062,0.008216,0.85294,low_conf (previous frame)
+0.4201,0.98062,0.0080521,0.85294,low_conf (previous frame)
+0.42864,0.98062,0.0078918,0.85294,low_conf (previous frame)
+0.43702,0.98062,0.0077405,0.85294,low_conf (previous frame)
+0.44539,0.9804,0.0083183,0.85294,low_conf (previous frame)
+0.45377,0.9804,0.0081647,0.85294,low_conf (previous frame)
+0.46215,0.9804,0.0080167,0.85294,low_conf (previous frame)
+0.47052,0.9804,0.007874,0.85294,low_conf (previous frame)
+0.47906,0.98046,0.0077337,0.86765,low_conf (previous frame)
+0.48744,0.98024,0.0082617,0.86765,low_conf (previous frame)
+0.49581,0.98024,0.0081222,0.86765,low_conf (previous frame)
+0.50419,0.98024,0.0079872,0.86765,low_conf (previous frame)
+0.51256,0.98024,0.0078567,0.86765,low_conf (previous frame)
+0.52094,0.98008,0.0080396,0.86765,low_conf (previous frame)
+0.52948,0.98008,0.0079099,0.86765,low_conf (previous frame)
+0.53785,0.98008,0.0077868,0.86765,low_conf (previous frame)
+0.54623,0.98008,0.0076674,0.86765,low_conf (previous frame)
+0.55461,0.98008,0.0075516,0.86765,low_conf (previous frame)
+0.56298,0.98008,0.0074392,0.86765,low_conf (previous frame)
+0.57136,0.98008,0.0073301,0.86765,low_conf (previous frame)
+0.5799,0.98008,0.0072222,0.86765,low_conf (previous frame)
+0.58827,0.98008,0.0071194,0.86765,low_conf (previous frame)
+0.59665,0.98003,0.0072894,0.86765,low_conf (previous frame)
+0.60503,0.97986,0.0074547,0.86765,low_conf (previous frame)
+0.6134,0.97986,0.0073529,0.86765,low_conf (previous frame)
+0.62178,0.97986,0.0072539,0.86765,low_conf (previous frame)
+0.63015,0.97992,0.0071575,0.88235,low_conf (previous frame)
+0.63869,0.97992,0.0070618,0.88235,low_conf (previous frame)
+0.64707,0.97992,0.0069704,0.88235,low_conf (previous frame)
+0.65544,0.97997,0.0068813,0.89706,low_conf (previous frame)
+0.66382,0.97997,0.0067945,0.89706,low_conf (previous frame)
+0.6722,0.97997,0.0067098,0.89706,low_conf (previous frame)
+0.68057,0.98013,0.0066272,0.91176,low_conf (previous frame)
+0.68911,0.98013,0.0065451,0.91176,low_conf (previous frame)
+0.69749,0.98013,0.0064665,0.91176,low_conf (previous frame)
+0.70586,0.98013,0.0063898,0.91176,low_conf (previous frame)
+0.71424,0.98013,0.0063148,0.91176,low_conf (previous frame)
+0.72262,0.98013,0.0062416,0.91176,low_conf (previous frame)
+0.73099,0.98013,0.0061701,0.91176,low_conf (previous frame)
+0.73953,0.98013,0.0060989,0.91176,low_conf (previous frame)
+0.74791,0.98013,0.0060306,0.91176,low_conf (previous frame)
+0.75628,0.98013,0.0059638,0.91176,low_conf (previous frame)
+0.76466,0.98019,0.0058985,0.92647,low_conf (previous frame)
+0.77303,0.98019,0.0058345,0.92647,low_conf (previous frame)
+0.78141,0.98024,0.005772,0.94118,low_conf (previous frame)
+0.78995,0.98024,0.0057096,0.94118,low_conf (previous frame)
+0.79832,0.98029,0.0056497,0.95588,low_conf (previous frame)
+0.8067,0.98029,0.0055911,0.95588,low_conf (previous frame)
+0.81508,0.98029,0.0055336,0.95588,low_conf (previous frame)
+0.82345,0.98029,0.0054773,0.95588,low_conf (previous frame)
+0.83183,0.98029,0.0054222,0.95588,low_conf (previous frame)
+0.84021,0.98029,0.0053681,0.95588,low_conf (previous frame)
+0.84874,0.98029,0.0053141,0.95588,low_conf (previous frame)
+0.85712,0.98029,0.0052622,0.95588,low_conf (previous frame)
+0.8655,0.98029,0.0052112,0.95588,low_conf (previous frame)
+0.87387,0.98035,0.0051613,0.97059,low_conf (previous frame)
+0.88225,0.9804,0.0051123,0.98529,low_conf (previous frame)
+0.89062,0.9804,0.0050642,0.98529,low_conf (previous frame)
+0.89916,0.98046,0.0050161,1,low_conf (previous frame)
+0.90754,0.98046,0.0049698,1,low_conf (previous frame)
+0.91591,0.98046,0.0049244,1,low_conf (previous frame)
+0.92429,0.98046,0.0048797,1,low_conf (previous frame)
+0.93267,0.98046,0.0048359,1,low_conf (previous frame)
+0.94104,0.98046,0.0047929,1,low_conf (previous frame)
+0.94958,0.98046,0.0047498,1,low_conf (previous frame)
+0.95796,0.98046,0.0047083,1,low_conf (previous frame)
+0.96633,0.98046,0.0046674,1,low_conf (previous frame)
+0.97471,0.98046,0.0046273,1,low_conf (previous frame)
+0.98309,0.98046,0.0045879,1,low_conf (previous frame)
+0.99146,0.98046,0.0045491,1,low_conf (previous frame)
+1,0.98046,0.0045103,1,low_conf (previous frame)
+0.0043492,0.97719,0,0,"low_conf EMA (current, beta 0.3)"
+0.0085374,0.97719,0,0,"low_conf EMA (current, beta 0.3)"
+0.016914,0.97719,0,0,"low_conf EMA (current, beta 0.3)"
+0.02529,0.97719,0,0,"low_conf EMA (current, beta 0.3)"
+0.033666,0.97719,0,0,"low_conf EMA (current, beta 0.3)"
+0.042043,0.97719,0.0038314,0.014706,"low_conf EMA (current, beta 0.3)"
+0.050419,0.97751,0.01278,0.088235,"low_conf EMA (current, beta 0.3)"
+0.058956,0.97794,0.016393,0.17647,"low_conf EMA (current, beta 0.3)"
+0.067332,0.97845,0.021531,0.26471,"low_conf EMA (current, beta 0.3)"
+0.075709,0.97861,0.025532,0.36765,"low_conf EMA (current, beta 0.3)"
+0.084085,0.97953,0.022989,0.47059,"low_conf EMA (current, beta 0.3)"
+0.092461,0.97953,0.02439,0.5,"low_conf EMA (current, beta 0.3)"
+0.10084,0.97985,0.023962,0.55882,"low_conf EMA (current, beta 0.3)"
+0.10938,0.98043,0.022091,0.66176,"low_conf EMA (current, beta 0.3)"
+0.11775,0.98054,0.02052,0.69118,"low_conf EMA (current, beta 0.3)"
+0.12613,0.98072,0.020434,0.75,"low_conf EMA (current, beta 0.3)"
+0.1345,0.98094,0.020359,0.82353,"low_conf EMA (current, beta 0.3)"
+0.14288,0.98115,0.019166,0.85294,"low_conf EMA (current, beta 0.3)"
+0.15126,0.98115,0.018104,0.85294,"low_conf EMA (current, beta 0.3)"
+0.15979,0.98121,0.017137,0.86765,"low_conf EMA (current, beta 0.3)"
+0.16817,0.98131,0.016284,0.89706,"low_conf EMA (current, beta 0.3)"
+0.17655,0.98131,0.015511,0.89706,"low_conf EMA (current, beta 0.3)"
+0.18492,0.98121,0.015679,0.91176,"low_conf EMA (current, beta 0.3)"
+0.1933,0.98137,0.015,0.92647,"low_conf EMA (current, beta 0.3)"
+0.20168,0.98142,0.014377,0.94118,"low_conf EMA (current, beta 0.3)"
+0.21005,0.98142,0.013804,0.94118,"low_conf EMA (current, beta 0.3)"
+0.21859,0.98148,0.013265,0.95588,"low_conf EMA (current, beta 0.3)"
+0.22697,0.98153,0.012775,0.97059,"low_conf EMA (current, beta 0.3)"
+0.23534,0.98153,0.01232,0.97059,"low_conf EMA (current, beta 0.3)"
+0.24372,0.98153,0.011897,0.97059,"low_conf EMA (current, beta 0.3)"
+0.25209,0.98153,0.011502,0.97059,"low_conf EMA (current, beta 0.3)"
+0.26047,0.98158,0.011132,0.98529,"low_conf EMA (current, beta 0.3)"
+0.26901,0.98158,0.010778,0.98529,"low_conf EMA (current, beta 0.3)"
+0.27738,0.98158,0.010453,0.98529,"low_conf EMA (current, beta 0.3)"
+0.28576,0.98158,0.010147,0.98529,"low_conf EMA (current, beta 0.3)"
+0.29414,0.98158,0.0098576,0.98529,"low_conf EMA (current, beta 0.3)"
+0.30251,0.98158,0.0095847,0.98529,"low_conf EMA (current, beta 0.3)"
+0.31089,0.98158,0.0093264,0.98529,"low_conf EMA (current, beta 0.3)"
+0.31943,0.98158,0.0090772,0.98529,"low_conf EMA (current, beta 0.3)"
+0.3278,0.98158,0.0088452,0.98529,"low_conf EMA (current, beta 0.3)"
+0.33618,0.98158,0.0086248,0.98529,"low_conf EMA (current, beta 0.3)"
+0.34456,0.98158,0.0084151,0.98529,"low_conf EMA (current, beta 0.3)"
+0.35293,0.98158,0.0082154,0.98529,"low_conf EMA (current, beta 0.3)"
+0.36131,0.98158,0.008025,0.98529,"low_conf EMA (current, beta 0.3)"
+0.36985,0.98158,0.0078397,0.98529,"low_conf EMA (current, beta 0.3)"
+0.37822,0.98158,0.0076661,0.98529,"low_conf EMA (current, beta 0.3)"
+0.3866,0.98158,0.0075,0.98529,"low_conf EMA (current, beta 0.3)"
+0.39497,0.98158,0.0073409,0.98529,"low_conf EMA (current, beta 0.3)"
+0.40335,0.98158,0.0071885,0.98529,"low_conf EMA (current, beta 0.3)"
+0.41173,0.98158,0.0070423,0.98529,"low_conf EMA (current, beta 0.3)"
+0.4201,0.98158,0.0069018,0.98529,"low_conf EMA (current, beta 0.3)"
+0.42864,0.98158,0.0067644,0.98529,"low_conf EMA (current, beta 0.3)"
+0.43702,0.98153,0.0070033,0.98529,"low_conf EMA (current, beta 0.3)"
+0.44539,0.98137,0.0072333,0.98529,"low_conf EMA (current, beta 0.3)"
+0.45377,0.98137,0.0070998,0.98529,"low_conf EMA (current, beta 0.3)"
+0.46215,0.98121,0.0073196,0.98529,"low_conf EMA (current, beta 0.3)"
+0.47052,0.98121,0.0071893,0.98529,"low_conf EMA (current, beta 0.3)"
+0.47906,0.98099,0.0077337,0.98529,"low_conf EMA (current, beta 0.3)"
+0.48744,0.98067,0.0082617,0.98529,"low_conf EMA (current, beta 0.3)"
+0.49581,0.98051,0.008447,0.98529,"low_conf EMA (current, beta 0.3)"
+0.50419,0.98051,0.0083067,0.98529,"low_conf EMA (current, beta 0.3)"
+0.51256,0.98051,0.008171,0.98529,"low_conf EMA (current, beta 0.3)"
+0.52094,0.98029,0.008658,0.98529,"low_conf EMA (current, beta 0.3)"
+0.52948,0.98029,0.0085184,0.98529,"low_conf EMA (current, beta 0.3)"
+0.53785,0.98029,0.0083857,0.98529,"low_conf EMA (current, beta 0.3)"
+0.54623,0.98029,0.0082572,0.98529,"low_conf EMA (current, beta 0.3)"
+0.55461,0.98029,0.0081324,0.98529,"low_conf EMA (current, beta 0.3)"
+0.56298,0.98029,0.0080114,0.98529,"low_conf EMA (current, beta 0.3)"
+0.57136,0.98029,0.007894,0.98529,"low_conf EMA (current, beta 0.3)"
+0.5799,0.98029,0.0077778,0.98529,"low_conf EMA (current, beta 0.3)"
+0.58827,0.98029,0.007667,0.98529,"low_conf EMA (current, beta 0.3)"
+0.59665,0.98029,0.0075594,0.98529,"low_conf EMA (current, beta 0.3)"
+0.60503,0.98029,0.0074547,0.98529,"low_conf EMA (current, beta 0.3)"
+0.6134,0.98046,0.0073529,1,"low_conf EMA (current, beta 0.3)"
+0.62178,0.98046,0.0072539,1,"low_conf EMA (current, beta 0.3)"
+0.63015,0.98046,0.0071575,1,"low_conf EMA (current, beta 0.3)"
+0.63869,0.98046,0.0070618,1,"low_conf EMA (current, beta 0.3)"
+0.64707,0.98046,0.0069704,1,"low_conf EMA (current, beta 0.3)"
+0.65544,0.98046,0.0068813,1,"low_conf EMA (current, beta 0.3)"
+0.66382,0.98046,0.0067945,1,"low_conf EMA (current, beta 0.3)"
+0.6722,0.98046,0.0067098,1,"low_conf EMA (current, beta 0.3)"
+0.68057,0.98046,0.0066272,1,"low_conf EMA (current, beta 0.3)"
+0.68911,0.98046,0.0065451,1,"low_conf EMA (current, beta 0.3)"
+0.69749,0.98046,0.0064665,1,"low_conf EMA (current, beta 0.3)"
+0.70586,0.98046,0.0063898,1,"low_conf EMA (current, beta 0.3)"
+0.71424,0.98046,0.0063148,1,"low_conf EMA (current, beta 0.3)"
+0.72262,0.98046,0.0062416,1,"low_conf EMA (current, beta 0.3)"
+0.73099,0.98046,0.0061701,1,"low_conf EMA (current, beta 0.3)"
+0.73953,0.98046,0.0060989,1,"low_conf EMA (current, beta 0.3)"
+0.74791,0.98046,0.0060306,1,"low_conf EMA (current, beta 0.3)"
+0.75628,0.98046,0.0059638,1,"low_conf EMA (current, beta 0.3)"
+0.76466,0.98046,0.0058985,1,"low_conf EMA (current, beta 0.3)"
+0.77303,0.98046,0.0058345,1,"low_conf EMA (current, beta 0.3)"
+0.78141,0.98046,0.005772,1,"low_conf EMA (current, beta 0.3)"
+0.78995,0.98046,0.0057096,1,"low_conf EMA (current, beta 0.3)"
+0.79832,0.98046,0.0056497,1,"low_conf EMA (current, beta 0.3)"
+0.8067,0.98046,0.0055911,1,"low_conf EMA (current, beta 0.3)"
+0.81508,0.98046,0.0055336,1,"low_conf EMA (current, beta 0.3)"
+0.82345,0.98046,0.0054773,1,"low_conf EMA (current, beta 0.3)"
+0.83183,0.98046,0.0054222,1,"low_conf EMA (current, beta 0.3)"
+0.84021,0.98046,0.0053681,1,"low_conf EMA (current, beta 0.3)"
+0.84874,0.98046,0.0053141,1,"low_conf EMA (current, beta 0.3)"
+0.85712,0.98046,0.0052622,1,"low_conf EMA (current, beta 0.3)"
+0.8655,0.98046,0.0052112,1,"low_conf EMA (current, beta 0.3)"
+0.87387,0.98046,0.0051613,1,"low_conf EMA (current, beta 0.3)"
+0.88225,0.98046,0.0051123,1,"low_conf EMA (current, beta 0.3)"
+0.89062,0.98046,0.0050642,1,"low_conf EMA (current, beta 0.3)"
+0.89916,0.98046,0.0050161,1,"low_conf EMA (current, beta 0.3)"
+0.90754,0.98046,0.0049698,1,"low_conf EMA (current, beta 0.3)"
+0.91591,0.98046,0.0049244,1,"low_conf EMA (current, beta 0.3)"
+0.92429,0.98046,0.0048797,1,"low_conf EMA (current, beta 0.3)"
+0.93267,0.98046,0.0048359,1,"low_conf EMA (current, beta 0.3)"
+0.94104,0.98046,0.0047929,1,"low_conf EMA (current, beta 0.3)"
+0.94958,0.98046,0.0047498,1,"low_conf EMA (current, beta 0.3)"
+0.95796,0.98046,0.0047083,1,"low_conf EMA (current, beta 0.3)"
+0.96633,0.98046,0.0046674,1,"low_conf EMA (current, beta 0.3)"
+0.97471,0.98046,0.0046273,1,"low_conf EMA (current, beta 0.3)"
+0.98309,0.98046,0.0045879,1,"low_conf EMA (current, beta 0.3)"
+0.99146,0.98046,0.0045491,1,"low_conf EMA (current, beta 0.3)"
+1,0.98046,0.0045103,1,"low_conf EMA (current, beta 0.3)"
+0.10293,0.97894,0.014085,0.32353,low_conf + min dwell 10
+0.10696,0.97926,0.013554,0.35294,low_conf + min dwell 10
+0.12532,0.97974,0.01928,0.52941,low_conf + min dwell 10
+0.13901,0.98083,0.017381,0.73529,low_conf + min dwell 10
+0.14707,0.98088,0.017525,0.76471,low_conf + min dwell 10
+0.15931,0.98137,0.016178,0.86765,low_conf + min dwell 10
+0.17059,0.98142,0.016053,0.92647,low_conf + min dwell 10
+0.19443,0.98137,0.015742,0.97059,low_conf + min dwell 10
+0.20973,0.98137,0.014593,0.97059,low_conf + min dwell 10
+0.22729,0.98137,0.013466,0.97059,low_conf + min dwell 10
+0.24307,0.98137,0.012591,0.97059,low_conf + min dwell 10
+0.26353,0.98137,0.011614,0.97059,low_conf + min dwell 10
+0.28689,0.98137,0.010668,0.97059,low_conf + min dwell 10
+0.30622,0.98153,0.0099947,0.98529,low_conf + min dwell 10
+0.32313,0.98153,0.0094716,0.98529,low_conf + min dwell 10
+0.34037,0.98169,0.008992,1,low_conf + min dwell 10
+0.35567,0.98169,0.0086051,1,low_conf + min dwell 10
+0.37162,0.98169,0.0082358,1,low_conf + min dwell 10
+0.39207,0.98169,0.0078061,1,low_conf + min dwell 10
+0.40255,0.98169,0.007603,1,low_conf + min dwell 10
+0.41817,0.98169,0.007319,1,low_conf + min dwell 10
+0.42848,0.98169,0.0071429,1,low_conf + min dwell 10
+0.43911,0.98169,0.0069699,1,low_conf + min dwell 10
+0.44958,0.98169,0.0068076,1,low_conf + min dwell 10
+0.45651,0.98169,0.0067043,1,low_conf + min dwell 10
+0.46762,0.98169,0.006545,1,low_conf + min dwell 10
+0.47632,0.98169,0.0064254,1,low_conf + min dwell 10
+0.48792,0.98164,0.0066028,1,low_conf + min dwell 10
+0.49581,0.98164,0.0064977,1,low_conf + min dwell 10
+0.50145,0.98164,0.0064247,1,low_conf + min dwell 10
+0.5145,0.98131,0.0068879,1,low_conf + min dwell 10
+0.51933,0.98131,0.0068238,1,low_conf + min dwell 10
+0.52529,0.98078,0.007973,1,low_conf + min dwell 10
+0.53351,0.98078,0.0078502,1,low_conf + min dwell 10
+0.53769,0.98046,0.0083883,1,low_conf + min dwell 10
+0.54591,0.98046,0.008262,1,low_conf + min dwell 10
+0.55348,0.98046,0.008149,1,low_conf + min dwell 10
+0.55783,0.98046,0.0080855,1,low_conf + min dwell 10
+0.56814,0.98046,0.0079388,1,low_conf + min dwell 10
+0.57571,0.98046,0.0078344,1,low_conf + min dwell 10
+0.58199,0.98046,0.0077498,1,low_conf + min dwell 10
+0.58972,0.98046,0.0076482,1,low_conf + min dwell 10
+0.59907,0.98046,0.0075289,1,low_conf + min dwell 10
+0.60519,0.98046,0.0074528,1,low_conf + min dwell 10
+0.61195,0.98046,0.0073704,1,low_conf + min dwell 10
+0.62323,0.98046,0.007237,1,low_conf + min dwell 10
+0.62935,0.98046,0.0071666,1,low_conf + min dwell 10
+0.63563,0.98046,0.0070958,1,low_conf + min dwell 10
+0.64304,0.98046,0.007014,1,low_conf + min dwell 10
+0.65641,0.98046,0.0068712,1,low_conf + min dwell 10
+0.66865,0.98046,0.0067454,1,low_conf + min dwell 10
+0.68621,0.98046,0.0065728,1,low_conf + min dwell 10
+0.6962,0.98046,0.0064785,1,low_conf + min dwell 10
+0.70023,0.98046,0.0064412,1,low_conf + min dwell 10
+0.70683,0.98046,0.006381,1,low_conf + min dwell 10
+0.71086,0.98046,0.0063449,1,low_conf + min dwell 10
+0.72197,0.98046,0.0062472,1,low_conf + min dwell 10
+0.72632,0.98046,0.0062098,1,low_conf + min dwell 10
+0.7384,0.98046,0.0061082,1,low_conf + min dwell 10
+0.74581,0.98046,0.0060475,1,low_conf + min dwell 10
+0.7558,0.98046,0.0059676,1,low_conf + min dwell 10
+0.76289,0.98046,0.0059122,1,low_conf + min dwell 10
+0.7682,0.98046,0.0058713,1,low_conf + min dwell 10
+0.77851,0.98046,0.0057935,1,low_conf + min dwell 10
+0.7856,0.98046,0.0057412,1,low_conf + min dwell 10
+0.79285,0.98046,0.0056887,1,low_conf + min dwell 10
+0.79994,0.98046,0.0056383,1,low_conf + min dwell 10
+0.80815,0.98046,0.005581,1,low_conf + min dwell 10
+0.81347,0.98046,0.0055446,1,low_conf + min dwell 10
+0.81749,0.98046,0.0055172,1,low_conf + min dwell 10
+0.82345,0.98046,0.0054773,1,low_conf + min dwell 10
+0.83344,0.98046,0.0054117,1,low_conf + min dwell 10
+0.83715,0.98046,0.0053877,1,low_conf + min dwell 10
+0.84037,0.98046,0.0053671,1,low_conf + min dwell 10
+0.84955,0.98046,0.0053091,1,low_conf + min dwell 10
+0.85148,0.98046,0.005297,1,low_conf + min dwell 10
+0.86018,0.98046,0.0052434,1,low_conf + min dwell 10
+0.86517,0.98046,0.0052132,1,low_conf + min dwell 10
+0.8692,0.98046,0.005189,1,low_conf + min dwell 10
+0.86952,0.98046,0.0051871,1,low_conf + min dwell 10
+0.87355,0.98046,0.0051632,1,low_conf + min dwell 10
+0.88032,0.98046,0.0051235,1,low_conf + min dwell 10
+0.89079,0.98046,0.0050633,1,low_conf + min dwell 10
+0.89562,0.98046,0.005036,1,low_conf + min dwell 10
+0.90061,0.98046,0.005008,1,low_conf + min dwell 10
+0.90367,0.98046,0.0049911,1,low_conf + min dwell 10
+0.90577,0.98046,0.0049795,1,low_conf + min dwell 10
+0.90915,0.98046,0.004961,1,low_conf + min dwell 10
+0.91253,0.98046,0.0049426,1,low_conf + min dwell 10
+0.91527,0.98046,0.0049278,1,low_conf + min dwell 10
+0.92171,0.98046,0.0048934,1,low_conf + min dwell 10
+0.92494,0.98046,0.0048763,1,low_conf + min dwell 10
+0.9309,0.98046,0.0048451,1,low_conf + min dwell 10
+0.93589,0.98046,0.0048193,1,low_conf + min dwell 10
+0.94459,0.98046,0.0047749,1,low_conf + min dwell 10
+0.94749,0.98046,0.0047603,1,low_conf + min dwell 10
+0.95409,0.98046,0.0047273,1,low_conf + min dwell 10
+0.95715,0.98046,0.0047122,1,low_conf + min dwell 10
+0.96263,0.98046,0.0046854,1,low_conf + min dwell 10
+0.96746,0.98046,0.004662,1,low_conf + min dwell 10
+0.96923,0.98046,0.0046535,1,low_conf + min dwell 10
+0.97471,0.98046,0.0046273,1,low_conf + min dwell 10
+0.97986,0.98046,0.004603,1,low_conf + min dwell 10
+0.98421,0.98046,0.0045827,1,low_conf + min dwell 10
+0.98647,0.98046,0.0045722,1,low_conf + min dwell 10
+0.99275,0.98046,0.0045432,1,low_conf + min dwell 10
+0.9934,0.98046,0.0045403,1,low_conf + min dwell 10
+0.99517,0.98046,0.0045322,1,low_conf + min dwell 10
+0.99549,0.98046,0.0045307,1,low_conf + min dwell 10
+0.99839,0.98046,0.0045176,1,low_conf + min dwell 10
+0.99984,0.98046,0.004511,1,low_conf + min dwell 10
+0.99984,0.98046,0.004511,1,low_conf + min dwell 10
+0.99984,0.98046,0.004511,1,low_conf + min dwell 10
+1,0.98046,0.0045103,1,low_conf + min dwell 10
+0.00016108,0.97719,0,0,"conf_drop (previous frame, thesis signal)"
+0.0085374,0.97719,0,0,"conf_drop (previous frame, thesis signal)"
+0.016914,0.97735,0,0.014706,"conf_drop (previous frame, thesis signal)"
+0.02529,0.97735,0,0.014706,"conf_drop (previous frame, thesis signal)"
+0.033666,0.97751,0,0.029412,"conf_drop (previous frame, thesis signal)"
+0.042043,0.97805,0.0076628,0.11765,"conf_drop (previous frame, thesis signal)"
+0.050419,0.978,0.01278,0.14706,"conf_drop (previous frame, thesis signal)"
+1,0.98046,0.0045103,1,"conf_drop (previous frame, thesis signal)"
+0.00016108,0.97719,0,0,conf_drop (current frame)
+0.0085374,0.97719,0,0,conf_drop (current frame)
+0.016914,0.97719,0,0,conf_drop (current frame)
+0.02529,0.97719,0,0,conf_drop (current frame)
+0.033666,0.97719,0,0,conf_drop (current frame)
+0.042043,0.97735,0.011494,0.058824,conf_drop (current frame)
+0.050419,0.97762,0.01278,0.10294,conf_drop (current frame)
+0.058956,0.97843,0.019126,0.22059,conf_drop (current frame)
+0.067332,0.97911,0.016746,0.35294,conf_drop (current frame)
+0.075709,0.97962,0.019149,0.47059,conf_drop (current frame)
+0.084085,0.98054,0.017241,0.63235,conf_drop (current frame)
+0.092461,0.98054,0.015679,0.63235,conf_drop (current frame)
+0.10084,0.98064,0.014377,0.66176,conf_drop (current frame)
+0.10938,0.98048,0.014728,0.66176,conf_drop (current frame)
+0.11775,0.98048,0.01368,0.66176,conf_drop (current frame)
+0.12613,0.98048,0.012771,0.66176,conf_drop (current frame)
+0.1345,0.98048,0.011976,0.66176,conf_drop (current frame)
+0.14288,0.98064,0.011274,0.67647,conf_drop (current frame)
+0.15126,0.98048,0.011715,0.67647,conf_drop (current frame)
+0.15979,0.98048,0.011089,0.67647,conf_drop (current frame)
+0.16817,0.98048,0.010536,0.67647,conf_drop (current frame)
+0.17655,0.98048,0.010036,0.67647,conf_drop (current frame)
+0.18492,0.98048,0.0095819,0.67647,conf_drop (current frame)
+0.1933,0.98048,0.0091667,0.67647,conf_drop (current frame)
+0.20168,0.98048,0.0087859,0.67647,conf_drop (current frame)
+0.21005,0.98048,0.0084356,0.67647,conf_drop (current frame)
+0.21859,0.98048,0.0081061,0.67647,conf_drop (current frame)
+0.22697,0.98048,0.007807,0.67647,conf_drop (current frame)
+0.23534,0.98048,0.0075291,0.67647,conf_drop (current frame)
+0.24372,0.98048,0.0072703,0.67647,conf_drop (current frame)
+0.25209,0.98048,0.0070288,0.67647,conf_drop (current frame)
+0.26047,0.98048,0.0068027,0.67647,conf_drop (current frame)
+0.26901,0.98048,0.0065868,0.67647,conf_drop (current frame)
+0.27738,0.98048,0.0063879,0.67647,conf_drop (current frame)
+0.28576,0.98048,0.0062007,0.67647,conf_drop (current frame)
+0.29414,0.98048,0.0060241,0.67647,conf_drop (current frame)
+0.30251,0.98048,0.0058573,0.67647,conf_drop (current frame)
+0.31089,0.98043,0.0062176,0.67647,conf_drop (current frame)
+0.31943,0.98043,0.0060514,0.67647,conf_drop (current frame)
+0.3278,0.98043,0.0058968,0.67647,conf_drop (current frame)
+0.33618,0.98043,0.0057499,0.67647,conf_drop (current frame)
+0.34456,0.98043,0.0056101,0.67647,conf_drop (current frame)
+0.35293,0.98043,0.005477,0.67647,conf_drop (current frame)
+0.36131,0.98027,0.0057958,0.67647,conf_drop (current frame)
+0.36985,0.98027,0.005662,0.67647,conf_drop (current frame)
+0.37822,0.98027,0.0055366,0.67647,conf_drop (current frame)
+0.3866,0.98027,0.0054167,0.67647,conf_drop (current frame)
+0.39497,0.98027,0.0053018,0.67647,conf_drop (current frame)
+0.40335,0.98027,0.0051917,0.67647,conf_drop (current frame)
+0.41173,0.98027,0.0050861,0.67647,conf_drop (current frame)
+0.4201,0.98011,0.0053681,0.67647,conf_drop (current frame)
+0.42864,0.98011,0.0052612,0.67647,conf_drop (current frame)
+0.43702,0.98011,0.0051603,0.67647,conf_drop (current frame)
+0.44539,0.97995,0.005425,0.67647,conf_drop (current frame)
+1,0.98046,0.0045103,1,conf_drop (current frame)
+0.0016108,0.97719,0,0,conf_drop (previous) + min dwell 10
+0.0099871,0.97719,0,0,conf_drop (previous) + min dwell 10
+0.019974,0.97767,0,0.044118,conf_drop (previous) + min dwell 10
+0.0327,0.978,0,0.088235,conf_drop (previous) + min dwell 10
+0.045909,0.9781,0.0070175,0.11765,conf_drop (previous) + min dwell 10
+0.061211,0.97864,0.015789,0.23529,conf_drop (previous) + min dwell 10
+0.069427,0.97886,0.013921,0.26471,conf_drop (previous) + min dwell 10
+1,0.98046,0.0045103,1,conf_drop (previous) + min dwell 10

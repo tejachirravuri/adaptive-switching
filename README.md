@@ -107,3 +107,9 @@ $env:DMS_THESIS_ROOT = "G:\Teja_Master_Thesis\dms_thesis"   # folder with the th
 
 CPU only. Measured: 8-12 minutes per dataset on a laptop CPU (the three ran in parallel).
 `scripts\make_figures.py` redraws all figures from the saved result files.
+
+## Related work
+
+[insulator-inspection-copilot](https://github.com/tejachirravuri/insulator-inspection-copilot)
+is the application side: the thesis YOLO detectors behind an inspection assistant with vision
+review, retrieval over standards documents and an MCP server.

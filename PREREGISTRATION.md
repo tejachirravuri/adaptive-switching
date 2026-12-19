@@ -74,3 +74,18 @@ If a criterion fails, the result is reported as a failure, with the reason.
 - Ablation: calibrating with frames instead of videos as units, to show what breaks.
 - Sample-size analysis: how many calibration videos the bound needs for a given epsilon.
 - YOLO26 n/l pair on Anti-UAV (usage only; no Jetson energy measured for it).
+
+## Deviation 1 (2026-12-19, before any split result was read)
+
+The pre-registered `conf_ema` baseline was "replayed per test video". On Anti-UAV that
+replay resets both EMAs to 0 at every sequence start. The slow EMA (beta 0.02) then needs
+about 100 frames to settle, which is the length of a whole Anti-UAV sequence, so the
+policy hardly fires (5.5% accurate usage instead of the thesis' 16.4%). That is an
+artefact of the replay, not the thesis policy. The baseline is therefore the thesis'
+recorded decisions (one stream over all sequences, as the thesis ran it; the
+re-implementation reproduces them exactly). The per-video-reset variant is kept as a
+secondary row (`conf_ema_reset`). Only fast-model confidences carry over between
+sequences in the recorded stream, never labels, so no test label leaks into the
+baseline. Insulators are unaffected: each thesis run was one video, so the two
+variants are identical there. A first launch of the full runs was stopped before it
+wrote any results.
